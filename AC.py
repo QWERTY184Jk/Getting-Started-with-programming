@@ -1,0 +1,5 @@
+print("John March 12, 1990")
+print("Alice July 23, 1985")
+print("Bob October 5, 1978")
+print("Eve January 30, 2000")
+print("Charlie December 15, 1995")
